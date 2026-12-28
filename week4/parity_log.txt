@@ -1,0 +1,16 @@
+WARNING: imem.v:8: $readmemh(program.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile cpu.vcd opened for output.
+Cycle 0 | PC=0x01 | INSTR=0x301 | A=21 (0x15) | Z=0 | sum(DMEM[0])=0
+Cycle 1 | PC=0x02 | INSTR=0x101 | A=21 (0x15) | Z=0 | sum(DMEM[0])=0
+Cycle 2 | PC=0x03 | INSTR=0x302 | A=1 (0x01) | Z=0 | sum(DMEM[0])=0
+Cycle 3 | PC=0x04 | INSTR=0x201 | A=1 (0x01) | Z=0 | sum(DMEM[0])=0
+Cycle 4 | PC=0x05 | INSTR=0x802 | A=21 (0x15) | Z=0 | sum(DMEM[0])=0
+Cycle 5 | PC=0x06 | INSTR=0xa0a | A=1 (0x01) | Z=0 | sum(DMEM[0])=0
+Cycle 6 | PC=0x07 | INSTR=0x101 | A=1 (0x01) | Z=0 | sum(DMEM[0])=0
+Cycle 7 | PC=0x08 | INSTR=0x300 | A=1 (0x01) | Z=0 | sum(DMEM[0])=0
+Cycle 8 | PC=0x09 | INSTR=0x90c | A=1 (0x01) | Z=0 | sum(DMEM[0])=1
+Cycle 9 | PC=0x0c | INSTR=0x200 | A=1 (0x01) | Z=0 | sum(DMEM[0])=1
+Cycle 10 | PC=0x0d | INSTR=0xf00 | A=1 (0x01) | Z=0 | sum(DMEM[0])=1
+
+[FAIL] Expected 55 (0x37), got A=1, DMEM[0]=1
+tb_cpu.v:52: $finish called at 116000 (1ps)
