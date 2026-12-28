@@ -1,0 +1,19 @@
+module alu (
+    input  wire [7:0] a,
+    input  wire [7:0] b,
+    input  wire [1:0] alu_op, // 00: ADD, 01: SUB, 10: AND, 11: PASS_B
+    output reg  [7:0] result,
+    output wire       zero
+);
+    always @(*) begin
+        case (alu_op)
+            2'b00: result = a + b;
+            2'b01: result = a - b;
+            2'b10: result = a & b;
+            2'b11: result = b;
+            default: result = 8'h00;
+        endcase
+    end
+
+    assign zero = (result == 8'h00);
+endmodule
